@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">SHV FF Smooth</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_optimizer">Optimizer</string>
+    <string name="nav_aim">Aim Lab</string>
+    <string name="nav_touch">Touch</string>
+    <string name="nav_network">Network</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_run_scan">Run Smooth Check</string>
+    <string name="action_open_settings">Open</string>
+    <string name="disclaimer_independent">Independent gaming utility. Does not modify Free Fire files or system internals.</string>
+    <string name="disclaimer_manual_aim">100% manual practice tool. No aimbot, auto-headshot, or memory modification.</string>
+    <string name="disclaimer_touch_hw">Reads standard Android touch events only. Does not alter hardware firmware.</string>
+    <string name="disclaimer_network">Tests latency to public DNS endpoints only. Never interferes with game traffic.</string>
+</resources>
